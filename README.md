@@ -1,8 +1,7 @@
-# Python_Learning_Journey
+# Data Science Journey 
 
-### Python Learning Journey 🐍
+I'm using this repository to share my learning journey in Data Science. As I explore new concepts, tools, and technologies, I'll keep updating it with what I learn along the way.
 
-Welcome to my Python Learning Journey!
-I have started learning Python as part of my Data Science course. This repository contains my daily practice programs, concepts, exercises, and mini-projects as I progress.
+I'm taking this journey to expand my knowledge, improve my technical skills, and become more confident in working with different technologies.
 
-Goal:-To strengthen my Python programming skills and build a strong foundation for Data Science.
+**My goal is to keep learning, improving, and growing every day.**
